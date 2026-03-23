@@ -1,0 +1,19 @@
+[project]
+name = "persona-drift-sabotage"
+version = "0.1.0"
+description = "ControlArena plugin project for the Persona Drift Sabotage setting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "control-arena",
+]
+
+[project.entry-points.control_arena]
+persona_drift_sabotage_settings = "persona_drift_sabotage.entrypoint"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/persona_drift_sabotage"]
